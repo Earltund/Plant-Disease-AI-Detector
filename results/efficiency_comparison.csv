@@ -1,0 +1,4 @@
+Model,Total Params (M),GPU Latency (ms),CPU Latency (ms),GPU p95 (ms),CPU p95 (ms)
+resnet50,23.56,13.03 ± 6.56,194.7 ± 139.4,24.27,501.6
+mobilenet_v2,2.26,34.63 ± 12.58,110.6 ± 16.3,50.70,148.7
+vit_base,85.82,30.89 ± 1.25,168.0 ± 5.2,32.11,176.2

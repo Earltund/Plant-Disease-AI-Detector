@@ -1,0 +1,111 @@
+# =====================================================================
+# Plant Disease AI Detector — .gitignore
+# =====================================================================
+
+# ---------------------------------------------------------------------
+# Trained model checkpoints (too large for GitHub)
+# ---------------------------------------------------------------------
+# Total ~460 MB across the three models — exceeds standard GitHub limits.
+# Users should retrain or request a Google Drive / Hugging Face link.
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# ---------------------------------------------------------------------
+# Periodic backups taken during development
+# ---------------------------------------------------------------------
+checkpoints_backup_*/
+
+# ---------------------------------------------------------------------
+# Datasets — never commit
+# ---------------------------------------------------------------------
+plantvillage*/
+plantdoc*/
+PlantDoc*/
+*.zip
+*.tar
+*.tar.gz
+data/
+datasets/
+
+# ---------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ---------------------------------------------------------------------
+# Jupyter
+# ---------------------------------------------------------------------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Jupyter Notebook autosaves
+*.nbconvert.ipynb
+
+# ---------------------------------------------------------------------
+# IDE / editor files
+# ---------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ---------------------------------------------------------------------
+# Logs & temporary files
+# ---------------------------------------------------------------------
+*.log
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.cache/
+
+# ---------------------------------------------------------------------
+# OS-level cruft
+# ---------------------------------------------------------------------
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# ---------------------------------------------------------------------
+# Project-specific exclusions
+# ---------------------------------------------------------------------
+# The kagglehub cache directory if accidentally placed inside the project
+.cache/
+
+# Any local-only test outputs
+scratch/
+sandbox/

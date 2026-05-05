@@ -1,0 +1,4 @@
+Model,Total Params (M),Best Val Acc,Best Val F1,Best Epoch,Epochs Run,Training Time (min),Per-Epoch (min),Precision
+MobileNetV2,2.26,0.9748,0.9703,7,10,58.8,5.9,FP16
+ResNet50,23.56,0.9948,0.9935,8,10,104.3,10.4,FP32
+ViT-Base,85.82,0.9986,0.9977,8,10,1783.2,178.3,FP16

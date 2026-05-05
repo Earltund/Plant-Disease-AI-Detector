@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($f = Get-Item \"c:\\\\Users\\\\bycix\\\\OneDrive\\\\Desktop\\\\Keele\\\\AI Project\\\\dataset_storage\\\\plant_data.ipynb\"; Write-Output \"Name: $\\($f.Name\\), Size: $\\($f.Length\\)\")",
+      "PowerShell(jupyter nbconvert --to notebook --execute --inplace \"c:\\\\Users\\\\bycix\\\\OneDrive\\\\Desktop\\\\Keele\\\\AI Project\\\\dataset_storage\\\\plant_data.ipynb\" 2>&1)"
+    ]
+  }
+}
